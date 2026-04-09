@@ -1,20 +1,13 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
- */
-package org.JuanInteriano.main;
-
+package org.juaninteriano.main;
+import org.antonyperez.view.ViewMenuPrinsipal;
 /**
- *
- * @author informatica
- */
-public class Main {
-System.out.println("mi primer programa")
-    /**
-     * @param args the command line arguments
-     */
+*
+* @author Antony Perez
+*/
+public class main {
     public static void main(String[] args) {
-        // TODO code application logic here
+    ViewMenuPrincipal menu = new ViewMenuPrincipal();
+        System.out.println("Mi primer programa");
+        menu.mostraMenu();
     }
-    
 }
